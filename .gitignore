@@ -1,0 +1,38 @@
+
+# ================
+#  EDITOR FILES
+# ================
+# VS Code personal settings
+.vscode/
+
+# Cache / backup
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ================
+#  LOGS
+# ================
+*.log
+*.error
+*.log.*
+
+# ================
+#  ENV (if someday you add keys)
+# ================
+.env
+.env.*
+!.env.example
+
+# ================
+#  MISC
+# ================
+# Compressed output
+*.zip
+*.rar
+*.7z
+
+# Node (for safety, if you accidentally add node_modules)
+node_modules/
